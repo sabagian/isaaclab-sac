@@ -1,3 +1,25 @@
+> **Official Release Fork** — This is the version of Isaac Lab released alongside the paper:
+> **"Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion"**
+> Sabatini, Li, Hutter — ETH Zurich
+>
+> | Resource | Link |
+> |---|---|
+> | Paper (arXiv) | [ARXIV_LINK] |
+> | Project Page | [PROJECT_PAGE_LINK] |
+> | Companion rsl-rl-sac fork | [RSL_RL_SAC_FORK_LINK] |
+>
+> If you use this work, please also cite:
+> ```bibtex
+> @article{sabatini2026sac,
+>   title={Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion},
+>   author={Sabatini, Gianluca and Li, Chenhao and Hutter, Marco},
+>   journal={arXiv preprint arXiv:[ARXIV_ID]},
+>   year={2026}
+> }
+> ```
+
+---
+
 ![Isaac Lab](docs/source/_static/isaaclab.jpg)
 
 ---
