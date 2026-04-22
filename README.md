@@ -1,12 +1,14 @@
-> **Official Release Fork** — This is the version of Isaac Lab released alongside the paper:
+> <font color="red">This is the version of Isaac Lab released alongside the paper:
 > **"Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion"**
-> Sabatini, Li, Hutter — ETH Zurich
+> Sabatini, Li, Hutter — ETH Zurich</font>
 >
 > | Resource | Link |
 > |---|---|
 > | Paper (arXiv) | [ARXIV_LINK] |
 > | Project Page | [PROJECT_PAGE_LINK] |
 > | Companion rsl-rl-sac fork | [RSL_RL_SAC_FORK_LINK] |
+>
+> For installation instructions, please refer to the README of the [rsl_rl_sac](https://github.com/leggedrobotics/rsl_rl_sac) repository.
 >
 > If you use this work, please also cite:
 > ```bibtex
