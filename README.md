@@ -1,24 +1,31 @@
-> <font color="red">This is the version of Isaac Lab released alongside the paper:
-> **"Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion"**
-> Sabatini, Li, Hutter — ETH Zurich</font>
->
-> | Resource | Link |
-> |---|---|
-> | Paper (arXiv) | [ARXIV_LINK] |
-> | Project Page | [PROJECT_PAGE_LINK] |
-> | Companion rsl-rl-sac fork | [RSL_RL_SAC_FORK_LINK] |
->
-> For installation instructions, please refer to the README of the [rsl_rl_sac](https://github.com/leggedrobotics/rsl_rl_sac) repository.
->
-> If you use this work, please also cite:
-> ```bibtex
-> @article{sabatini2026sac,
->   title={Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion},
->   author={Sabatini, Gianluca and Li, Chenhao and Hutter, Marco},
->   journal={arXiv preprint arXiv:[ARXIV_ID]},
->   year={2026}
-> }
-> ```
+# Fork: SAC for High-Performance Legged Locomotion
+
+This is a fork of [Isaac Lab](https://github.com/isaac-sim/IsaacLab) with environments and training scripts for **Soft Actor-Critic (SAC)**-based legged locomotion, released alongside:
+
+**"Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion"**
+Sabatini, Li, Hutter — ETH Zurich
+
+| Resource | Link |
+|---|---|
+| Paper (arXiv) | [ARXIV_LINK] |
+| Project Page | https://sabagian.github.io/sac_release_project/ |
+| Companion rsl-rl-sac fork | https://github.com/leggedrobotics/rsl_rl_sac |
+
+<u>For installation instructions, please refer to the README of the [companion rsl_rl_sac fork](https://github.com/leggedrobotics/rsl_rl_sac).</u>
+
+If you use this work, please also cite:
+```bibtex
+@article{sabatini2026sac,
+  title={Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion},
+  author={Sabatini, Gianluca and Li, Chenhao and Hutter, Marco},
+  journal={arXiv preprint arXiv:[ARXIV_ID]},
+  year={2026}
+}
+```
+
+---
+
+<font color="red">*The following is the original Isaac Lab README.*</font>
 
 ---
 
