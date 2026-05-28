@@ -7,7 +7,7 @@ Sabatini, Li, Hutter — ETH Zurich
 
 | Resource | Link |
 |---|---|
-| Paper (arXiv) | [ARXIV_LINK] |
+| Paper (arXiv) | https://arxiv.org/abs/2605.24975 |
 | Project Page | https://sabagian.github.io/sac_release_project/ |
 | Companion rsl-rl-sac fork | https://github.com/leggedrobotics/rsl_rl_sac |
 
@@ -15,11 +15,14 @@ Sabatini, Li, Hutter — ETH Zurich
 
 If you use this work, please also cite:
 ```bibtex
-@article{sabatini2026sac,
+@misc{sabatini2026bridginggapenablingsoft,
   title={Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion},
-  author={Sabatini, Gianluca and Li, Chenhao and Hutter, Marco},
-  journal={arXiv preprint arXiv:[ARXIV_ID]},
-  year={2026}
+  author={Gianluca Sabatini and Chenhao Li and Marco Hutter},
+  year={2026},
+  eprint={2605.24975},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2605.24975},
 }
 ```
 
