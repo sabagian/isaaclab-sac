@@ -26,6 +26,39 @@ If you use this work, please also cite:
 }
 ```
 
+## Differences from upstream Isaac Lab
+
+The SAC support is small and mostly additive, so you can use this fork directly or cherry-pick the single commit [`ae4648e`](https://github.com/sabagian/isaaclab-sac/commit/ae4648e1eeb8bed5cb0321d7207785bda5365d1f) onto your own upstream `isaac-sim/IsaacLab` checkout. The changes are:
+
+- New per-robot SAC configs `agents/rsl_rl_sac_cfg.py` for `a1`, `anymal_b`, `anymal_d`, `cassie`, `g1`, `go1`, `go2`, `h1`, `spot`, plus the `__init__.py` entries registering the SAC Gym tasks, and the SAC config classes in `source/isaaclab_rl/isaaclab_rl/rsl_rl/rl_cfg.py`.
+- Modified `manager_based_rl_env.py` and `vecenv_wrapper.py` for proper timeout handling.
+- `train.py` / `play.py` add an `OffPolicyRunner` branch 
+- `utils.py` — handle the SAC model configs in the rsl-rl back-compat helper
+- `docker/` pull in `rsl_rl_sac` instead of upstream `rsl_rl`.
+
+```text
+.
+├── docker/
+│   ├── .env.base
+│   ├── Dockerfile.base
+│   └── docker-compose.yaml
+├── scripts/reinforcement_learning/rsl_rl/
+│   ├── train.py
+│   └── play.py
+└── source/
+    ├── isaaclab/isaaclab/envs/
+    │   └── manager_based_rl_env.py
+    ├── isaaclab_rl/isaaclab_rl/rsl_rl/
+    │   ├── rl_cfg.py
+    │   ├── utils.py
+    │   └── vecenv_wrapper.py
+    └── isaaclab_tasks/isaaclab_tasks/manager_based/locomotion/velocity/config/
+        └── <robot>/          # a1, anymal_b, anymal_d, cassie, g1, go1, go2, h1, spot
+            ├── __init__.py
+            └── agents/
+                └── rsl_rl_sac_cfg.py
+```
+
 ---
 
 <font color="red">*The following is the original Isaac Lab README.*</font>
